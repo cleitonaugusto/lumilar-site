@@ -30,6 +30,8 @@ h3 { font-size: 1.35rem; margin: 0 0 8px; }
 .nav { position: sticky; top: 0; z-index: 10; background: rgba(244, 241, 234, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
 .logo { display: flex; align-items: center; gap: 10px; font: 600 1.5rem Fraunces, serif; color: var(--navy); text-decoration: none; }
+.nav-right { display: flex; align-items: center; gap: 18px; }
+.lang { color: var(--muted); font-size: 0.95rem; }
 .logo img { width: 36px; height: 36px; border-radius: 9px; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 26px; border-radius: 14px; font-weight: 700; text-decoration: none; border: 2px solid var(--navy); transition: transform .15s; }

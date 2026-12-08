@@ -4,44 +4,38 @@
       <stop offset="0" stop-color="#1d3646"/>
       <stop offset="1" stop-color="#2f5566"/>
     </linearGradient>
-    <radialGradient id="glow" cx="512" cy="372" r="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffd978" stop-opacity=".55"/>
+    <radialGradient id="glow" cx="512" cy="430" r="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd978" stop-opacity=".6"/>
+      <stop offset=".55" stop-color="#ffd978" stop-opacity=".16"/>
       <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="beamL" x1="1" y1="0" x2="0" y2="0">
-      <stop offset="0" stop-color="#ffd978" stop-opacity=".75"/>
-      <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd978"/>
+      <stop offset="1" stop-color="#f29a52"/>
     </linearGradient>
-    <linearGradient id="beamR" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffd978" stop-opacity=".75"/>
-      <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="clay" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fbf8f1"/>
       <stop offset="1" stop-color="#e4ddcf"/>
     </linearGradient>
-    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4f8a8b"/>
-      <stop offset="1" stop-color="#3b7072"/>
-    </linearGradient>
+    <radialGradient id="pool" cx="512" cy="812" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd978" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="round"><rect width="1024" height="1024" rx="224"/></clipPath>
   </defs>
   <g clip-path="url(#round)">
   <rect id="bg" width="1024" height="1024" fill="url(#sky)"/>
-  <circle cx="512" cy="372" r="300" fill="url(#glow)"/>
-  <path d="M470 352 L40 250 L40 470 Z" fill="url(#beamL)"/>
-  <path d="M554 352 L984 250 L984 470 Z" fill="url(#beamR)"/>
-  <path d="M0 800 C 170 760, 330 790, 512 790 C 700 790, 860 750, 1024 790 L1024 1024 L0 1024 Z" fill="url(#sea)"/>
-  <path d="M0 880 C 200 850, 360 885, 540 872 C 720 860, 880 835, 1024 862 L1024 1024 L0 1024 Z" fill="#335f62" opacity=".9"/>
-  <path d="M438 440 L586 440 L622 812 L402 812 Z" fill="url(#tower)"/>
-  <path d="M427 548 L597 548 L605 620 L419 620 Z" fill="#e0715a"/>
-  <path d="M413 690 L611 690 L617 752 L407 752 Z" fill="#e0715a"/>
-  <rect x="418" y="420" width="188" height="26" rx="8" fill="#26414f"/>
-  <rect x="452" y="318" width="120" height="104" rx="10" fill="#ffd978"/>
-  <rect x="452" y="318" width="120" height="104" rx="10" fill="none" stroke="#26414f" stroke-width="12"/>
-  <path d="M512 318 L512 422" stroke="#26414f" stroke-width="8"/>
-  <path d="M432 322 Q512 230 592 322 Z" fill="#e0715a"/>
-  <circle cx="512" cy="232" r="14" fill="#26414f"/>
-  <rect x="380" y="806" width="264" height="34" rx="12" fill="#26414f"/>
+  <circle cx="512" cy="430" r="360" fill="url(#glow)"/>
+  <ellipse cx="512" cy="812" rx="300" ry="60" fill="url(#pool)"/>
+  <path d="M512 258 C 578 360, 612 438, 574 512 C 552 556, 472 556, 450 512 C 412 438, 446 360, 512 258 Z" fill="url(#flame)"/>
+  <path d="M512 380 C 544 432, 556 470, 538 504 C 528 524, 496 524, 486 504 C 468 470, 480 432, 512 380 Z" fill="#fff3c4"/>
+  <rect x="504" y="520" width="16" height="64" rx="6" fill="#26414f"/>
+  <path d="M276 590 C 300 760, 724 760, 748 590 Z" fill="url(#clay)"/>
+  <path d="M304 660 C 400 712, 624 712, 720 660 L 708 690 C 610 740, 414 740, 316 690 Z" fill="#e0715a"/>
+  <ellipse cx="512" cy="590" rx="236" ry="34" fill="#e4ddcf"/>
+  <ellipse cx="512" cy="588" rx="204" ry="20" fill="#26414f"/>
+  <rect x="504" y="548" width="16" height="44" rx="6" fill="#26414f"/>
+  <path d="M440 728 L584 728 L612 792 L412 792 Z" fill="#e0715a"/>
+  <rect x="386" y="786" width="252" height="30" rx="12" fill="#26414f"/>
   </g>
 </svg>

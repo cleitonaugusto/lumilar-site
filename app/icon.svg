@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3646"/>
+      <stop offset="1" stop-color="#2f5566"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="512" cy="372" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd978" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamL" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffd978" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd978" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbf8f1"/>
+      <stop offset="1" stop-color="#e4ddcf"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f8a8b"/>
+      <stop offset="1" stop-color="#3b7072"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1024" height="1024" rx="224"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+  <rect id="bg" width="1024" height="1024" fill="url(#sky)"/>
+  <circle cx="512" cy="372" r="300" fill="url(#glow)"/>
+  <path d="M470 352 L40 250 L40 470 Z" fill="url(#beamL)"/>
+  <path d="M554 352 L984 250 L984 470 Z" fill="url(#beamR)"/>
+  <path d="M0 800 C 170 760, 330 790, 512 790 C 700 790, 860 750, 1024 790 L1024 1024 L0 1024 Z" fill="url(#sea)"/>
+  <path d="M0 880 C 200 850, 360 885, 540 872 C 720 860, 880 835, 1024 862 L1024 1024 L0 1024 Z" fill="#335f62" opacity=".9"/>
+  <path d="M438 440 L586 440 L622 812 L402 812 Z" fill="url(#tower)"/>
+  <path d="M427 548 L597 548 L605 620 L419 620 Z" fill="#e0715a"/>
+  <path d="M413 690 L611 690 L617 752 L407 752 Z" fill="#e0715a"/>
+  <rect x="418" y="420" width="188" height="26" rx="8" fill="#26414f"/>
+  <rect x="452" y="318" width="120" height="104" rx="10" fill="#ffd978"/>
+  <rect x="452" y="318" width="120" height="104" rx="10" fill="none" stroke="#26414f" stroke-width="12"/>
+  <path d="M512 318 L512 422" stroke="#26414f" stroke-width="8"/>
+  <path d="M432 322 Q512 230 592 322 Z" fill="#e0715a"/>
+  <circle cx="512" cy="232" r="14" fill="#26414f"/>
+  <rect x="380" y="806" width="264" height="34" rx="12" fill="#26414f"/>
+  </g>
+</svg>
